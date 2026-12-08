@@ -145,7 +145,7 @@ This project uses:
 Unsupervised Learning
 Unlike supervised learning, there are no predefined labels.
 
-The algorithm discovers patterns automatically.
+THE ALGORITHM DISCOVERS PATTERNS AUTOMATICALLY. 
 
 Goal:
 
