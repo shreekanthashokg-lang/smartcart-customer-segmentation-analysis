@@ -276,7 +276,8 @@ Income
 Business Insights Generated
 The project helps businesses answer:
 
-Revenue Insights
+
+COMPLETE REVENUE INSIGHTS :
 Which customers generate most revenue?
 What are the spending habits of premium customers?
 Marketing Insights
