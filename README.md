@@ -157,7 +157,7 @@ Clustering Algorithm
 K-Means Clustering
 The most commonly used customer segmentation algorithm.
 
-Process
+PROCESS 
 Select K cluster centers.
 Assign customers to nearest center.
 Recalculate cluster centroids.
@@ -174,7 +174,7 @@ Determining Optimal Clusters
 Elbow Method
 Used to identify the best value of K.
 
-Measures:
+MEASURES :
 
 
 
