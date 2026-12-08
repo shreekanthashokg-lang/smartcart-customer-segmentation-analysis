@@ -41,7 +41,7 @@ Recency	Time since last purchase
 Membership Status	Loyalty program status
 Depending on the available dataset, additional features may also be included.
 
-Data Preprocessing
+TECHNIQUES : DATA PREPROCESSING 
 Raw datasets often contain inconsistencies.
 
 NOTE : BEFORE APPLAYING MACHINE LEARNING, 
