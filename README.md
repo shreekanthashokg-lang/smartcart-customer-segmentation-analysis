@@ -123,7 +123,7 @@ Feature engineering improves machine learning performance.
 
 Examples include:
 
-Total Customer Value
+CUTOMER TOTAL VALUES 
 
 
 Total Customer Value = Purchase Frequency × Average Purchase Amount
