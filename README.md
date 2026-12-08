@@ -308,7 +308,7 @@ The final project delivers:
 
 ✅ End-to-End Machine Learning Workflow
 
-Skills Demonstrated
+REUIRED SKILLS ARE DEMONSTRTED 
 This project showcases expertise in:
 
 Python Programming
