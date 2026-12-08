@@ -44,7 +44,8 @@ Depending on the available dataset, additional features may also be included.
 Data Preprocessing
 Raw datasets often contain inconsistencies.
 
-Before applying machine learning, the data undergoes preprocessing:
+NOTE : BEFORE APPLAYING MACHINE LEARNING, 
+ the data undergoes preprocessing:
 
 Missing Value Handling
 Missing entries are either:
