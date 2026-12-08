@@ -290,7 +290,7 @@ How can recommendations be personalized?
 Project Deliverables
 The final project delivers:
 
-✅ Cleaned Customer Dataset
+✅ CLEANED DATASETS OF CUSTOMER
 
 ✅ Exploratory Data Analysis Report
 
