@@ -85,7 +85,7 @@ Box Plot Analysis
 Exploratory Data Analysis (EDA)
 EDA helps understand customer behavior before modeling.
 
-Univariate Analysis
+ANALYSIS OF UNIVARIATE
 Analyzes one variable at a time.
 
 EXAMPLES :
