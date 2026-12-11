@@ -122,7 +122,7 @@ Understanding feature interactions
 Feature Engineering
 Feature engineering improves machine learning performance.
 
-Examples include:
+EXAMPLES OF BASIC INCLUDES :
 
 CUTOMER TOTAL VALUES 
 
