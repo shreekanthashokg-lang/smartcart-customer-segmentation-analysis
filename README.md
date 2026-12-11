@@ -13,7 +13,7 @@ New customers can receive onboarding campaigns.
 Low-engagement customers can receive retention campaigns.
 This project automates that process using Data Science and Machine Learning techniques.
 
-Business Problem
+BUSSINESS PROBLEM STATEMENT
 Retail and e-commerce businesses generate huge amounts of customer transaction data every day.
 
 However, many organizations struggle to answer questions such as:
