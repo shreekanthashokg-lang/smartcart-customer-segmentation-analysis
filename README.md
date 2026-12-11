@@ -3,7 +3,7 @@
 What is Customer Segmentation?
 Customer segmentation is the process of dividing a company's customers into groups based on similarities in their behavior, purchasing habits, spending patterns, demographics, and engagement levels.
 
-Instead of treating all customers the same, businesses can identify different customer types and create personalized marketing and sales strategies.
+INSTEAD OF TREATING IF ALL CUSTOMER THE SAME, businesses can identify different customer types and create personalized marketing and sales strategies.
 
 For example:
 
