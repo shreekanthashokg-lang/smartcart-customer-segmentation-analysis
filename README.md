@@ -29,7 +29,7 @@ The SmartCART Customer Segmentation Analysis project addresses these challenges 
 DATASET OVERVIEW
 The dataset generally contains customer-related information such as:
 
-Feature	Description
+FEATURE DESCRIPTION
 Customer ID	Unique customer identifier
 Age	Customer age
 Gender	Male/Female
