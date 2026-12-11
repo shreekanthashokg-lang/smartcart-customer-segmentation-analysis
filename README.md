@@ -114,7 +114,7 @@ Correlation Matrices
 Multivariate Analysis
 Examines several variables together.
 
-Useful for:
+WHAT ARE THE MOST USEFULL METRICS :
 
 Detecting hidden patterns
 Identifying natural customer groups
