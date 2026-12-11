@@ -88,7 +88,7 @@ EDA helps understand customer behavior before modeling.
 Univariate Analysis
 Analyzes one variable at a time.
 
-Examples:
+EXAMPLES :
 
 Income distribution
 Spending score distribution
