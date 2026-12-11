@@ -77,7 +77,7 @@ Category → Label Encoding
 Outlier Detection
 Extreme values can distort clustering.
 
-Techniques:
+TECHNICAL STACKS :
 
 IQR Method
 Z-Score Analysis
