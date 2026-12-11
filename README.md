@@ -26,7 +26,7 @@ How can we personalize marketing campaigns?
 How can we increase customer retention?
 The SmartCART Customer Segmentation Analysis project addresses these challenges by identifying natural customer groups from historical customer data.
 
-Dataset Overview
+DATASET OVERVIEW
 The dataset generally contains customer-related information such as:
 
 Feature	Description
